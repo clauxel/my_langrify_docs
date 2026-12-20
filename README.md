@@ -8,6 +8,8 @@
 
 [Langrify](https://langrify.com/) is an independent, interactive guide to the Rattle programming language. You can edit a program, run it, check a mathematical claim about its behavior and ask an AI tutor about the first line you don't understand. All you need to start is a browser.
 
+**Langrify makes proofs approachable by starting with a question you can answer in your head.** You already know the larger of 3 and 7. That leaves you free to ask why a checker would accept 255.
+
 If you know how an `if` statement works, you can follow the first experiment. If you already write Rust, try the [paired editors](https://langrify.com/rattle-vs-rust/#maximum) and see where each tool catches the same mistake.
 
 ## Try the 255 experiment
@@ -50,6 +52,8 @@ Check the proof again. Then try the tie case (5, 5). Both branches would satisfy
 
 ## Pick a question
 
+The ferry exercise is a particularly good introduction to boundary errors. You can work out the fare for a six-year-old on paper before reading a single line of Rattle.
+
 | Question | Experiment |
 | --- | --- |
 | Who pays on their sixth birthday? | [Ferry fares](https://langrify.com/playground/#ex=ticket_contract) · Change `age < 6` to `age <= 6`. Work out which passenger now travels free. |
@@ -82,7 +86,9 @@ Keep the [AnTT cheat sheet](https://langrify.com/antt-cheat-sheet/) open while y
 
 The [side-by-side editors](https://langrify.com/rattle-vs-rust/) offer 24 paired examples across eight topics. Edit either program or choose **Run both**.
 
-- **[Maximum](https://langrify.com/rattle-vs-rust/#maximum)** — Reverse the comparison. The Rust test reaches a failing pair at (0, 1). Rattle fails to prove the stated postcondition. Remove that condition and see what the checker can still tell you.
+A thoughtful comparison pairs **Incorrect** with [**Remove ensures**](https://langrify.com/rattle-vs-rust/#case-without-contract). The faulty code stays the same. Only the postcondition disappears, making its effect easy to see.
+
+- **[Maximum](https://langrify.com/rattle-vs-rust/#maximum)** — Reverse the comparison. The Rust test reaches a failing pair at (0, 1). Rattle fails to prove the stated postcondition. Which input makes the problem obvious to you?
 - **[Overflow](https://langrify.com/rattle-vs-rust/#overflow)** — Add 1 to a byte holding 255. Compare Rust with overflow checks on and off, then inspect the Rattle obligation.
 - **[Ownership](https://langrify.com/rattle-vs-rust/#ownership)** — Read a ticket number and leave the ticket behind. See why consuming the ticket matters.
 

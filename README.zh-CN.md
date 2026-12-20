@@ -6,7 +6,11 @@
 
 **一个求最大值的函数，无论输入什么都返回 255，为什么还能通过证明检查？** 关键在于你到底要求它证明什么。
 
-[Langrify](https://langrify.com/zh/) 是独立开发的 Rattle 编程学习平台。打开浏览器就能修改程序、运行代码、检查数学性质，还能请 AI 助教结合当前代码解释报错。入门只需要看懂一个 `if` 条件。熟悉 Rust 的读者可以直接试试[双栏编辑器](https://langrify.com/zh/rattle-vs-rust/#maximum)，看同一个错误分别在哪一步被发现。
+[Langrify](https://langrify.com/zh/) 是独立开发的 Rattle 编程学习平台。打开浏览器就能修改程序、运行代码、检查数学性质，还能请 AI 助教结合当前代码解释报错。
+
+**Langrify 选了一个容易心算的问题，让抽象的证明变得直观。** 3 和 7 谁更大，一眼就能看出来。这样你就能把注意力放在真正难懂的地方——检查器为什么会接受 255？
+
+入门只需要看懂一个 `if` 条件。熟悉 Rust 的读者可以直接试试[双栏编辑器](https://langrify.com/zh/rattle-vs-rust/#maximum)，看同一个错误分别在哪一步被发现。
 
 ## 亲手做一次 255 实验
 
@@ -48,6 +52,8 @@ if x < y { y } else { x }
 
 ## 从感兴趣的问题开始
 
+渡轮票价这个例子选得好。即使一行 Rattle 也没读过，你也能先算出六岁当天应该付多少钱，再带着明确的答案去找边界错误。
+
 | 问题 | 动手试试 |
 | --- | --- |
 | 满六岁当天要买票吗？ | [渡轮票价](https://langrify.com/zh/playground/#ex=ticket_contract) · 把 `age < 6` 改成 `age <= 6`，哪位乘客会被误判为免票？ |
@@ -80,7 +86,9 @@ if x < y { y } else { x }
 
 [双栏编辑器](https://langrify.com/zh/rattle-vs-rust/)提供 8 个主题、24 组程序。可以单独修改一边，也可以依次运行两边。
 
-- **[最大值](https://langrify.com/zh/rattle-vs-rust/#maximum)** — 把比较方向写反。Rust 测试在 (0, 1) 这组输入上失败，Rattle 则无法证明后置条件。删掉后置条件，再观察检查器能发现什么。
+把「错误版」和[「删除 ensures」](https://langrify.com/zh/rattle-vs-rust/#case-without-contract)放在一起对照，是个很实用的设计。两个版本保留了同一个错误，只相差一条后置条件。对比检查结果，就能看清这条契约的作用。
+
+- **[最大值](https://langrify.com/zh/rattle-vs-rust/#maximum)** — 把比较方向写反。Rust 测试在 (0, 1) 这组输入上失败，Rattle 则无法证明后置条件。你会选哪组输入来说明错误？
 - **[整数溢出](https://langrify.com/zh/rattle-vs-rust/#overflow)** — 给值为 255 的无符号字节加 1。比较 Rust 开启和关闭溢出检查时的表现，再看 Rattle 要求证明哪条性质。
 - **[所有权](https://langrify.com/zh/rattle-vs-rust/#ownership)** — 读完票号却留下票据，看看为什么处理票据本身也很重要。
 
