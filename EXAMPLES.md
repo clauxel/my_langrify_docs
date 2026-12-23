@@ -1,8 +1,12 @@
-# 18 Rattle programs to try
+# 18 selected Rattle exercises
 
-[Back to Langrify](README.md) · [简体中文](EXAMPLES.zh-CN.md)
+[Langrify](README.md)  /  **English** · [简体中文](EXAMPLES.zh-CN.md) · [Español](EXAMPLES.es.md) · [Português do Brasil](EXAMPLES.pt-BR.md) · [Français](EXAMPLES.fr.md)
 
-Each title opens an editable program. Predict the result, change one thing and run it. Unchanged starters can show a recording. Edits go through a live check.
+Open a title, predict the output and change one thing. Compare your prediction with the result.
+
+[All programs in the Playground](https://langrify.com/playground/) · [Notebook Lab](https://langrify.com/lab/)
+
+Reading the lessons and viewing recorded results is free. Live Rattle runs and proof checks use credits based on server time, even for unchanged examples. AI tutoring uses credits based on input and output tokens. See [free credits and rates](https://langrify.com/pricing/).
 
 ## Text and small programs
 

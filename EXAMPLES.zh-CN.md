@@ -1,8 +1,12 @@
-# 18 个 Rattle 动手练习
+# 18 个精选 Rattle 练习
 
-[返回简介](README.zh-CN.md) · [English](EXAMPLES.md)
+[Langrify](README.zh-CN.md)  /  [English](EXAMPLES.md) · **简体中文** · [Español](EXAMPLES.es.md) · [Português do Brasil](EXAMPLES.pt-BR.md) · [Français](EXAMPLES.fr.md)
 
-点击程序名直接打开练习场。先预测结果，再修改一处并运行。原始示例会显示录制结果，修改后会进行实时检查。
+点击标题打开程序，先预测输出，再改一处，对照实际结果。
+
+[练习场全部示例](https://langrify.com/zh/playground/) · [笔记本](https://langrify.com/zh/lab/)
+
+阅读课程和查看录制结果免费。实时运行 Rattle 和检查证明按服务器耗时扣除积分，未修改的示例也一样。AI 助教按输入和输出的 token 总量计费。详见[赠送积分和费率](https://langrify.com/zh/pricing/)。
 
 ## 文字与小程序
 

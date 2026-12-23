@@ -1,12 +1,16 @@
-# Langrify · 动手学 Rattle 编程
+# Langrify · 动手学 Rattle 和 AnTT
 
-[**打开 Langrify 中文版**](https://langrify.com/zh/?utm_source=github.com&utm_medium=referral&utm_campaign=langrify_guide) · [代码练习场](https://langrify.com/zh/playground/) · [笔记本](https://langrify.com/zh/lab/) · [18 个练习](EXAMPLES.zh-CN.md) · [English](README.md)
+[English](README.md) · **简体中文** · [Español](README.es.md) · [Português do Brasil](README.pt-BR.md) · [Français](README.fr.md)
+
+[Langrify](https://langrify.com/zh/?utm_source=github.com&utm_medium=referral&utm_campaign=langrify_guide) 是学习 Rattle 编程语言与 AnTT 的独立平台。你可以在浏览器里在线编译和运行 Rattle、检查证明、对照 Rust 代码，还能请 AI 助教解释编译错误。
+
+[练习场](https://langrify.com/zh/playground/) · [笔记本](https://langrify.com/zh/lab/) · [18 个精选 Rattle 练习](EXAMPLES.zh-CN.md) · [30 天学 Rattle 和 AnTT](LEARNING-PATH.zh-CN.md)
+
+[Rattle 与 Rust 对比](RATTLE-VS-RUST.zh-CN.md) · [Rattle 性能实测](BENCHMARKS.zh-CN.md) · [Langrify 常见问题](FAQ.zh-CN.md) · [Rattle 学习资源](RESOURCES.zh-CN.md)
 
 [![Langrify 中文首页展示求最大值的 Rattle 函数、后置条件和已录制的证明结果。](assets/langrify-zh.jpg)](https://langrify.com/zh/playground/#ex=max-contract)
 
 **一个求最大值的函数，无论输入什么都返回 255，为什么还能通过证明检查？** 关键在于你到底要求它证明什么。
-
-[Langrify](https://langrify.com/zh/) 是独立开发的 Rattle 编程学习平台。打开浏览器就能修改程序、运行代码、检查数学性质，还能请 AI 助教结合当前代码解释报错。
 
 **Langrify 选了一个容易心算的问题，让抽象的证明变得直观。** 3 和 7 谁更大，一眼就能看出来。这样你就能把注意力放在真正难懂的地方——检查器为什么会接受 255？
 
@@ -61,21 +65,21 @@ if x < y { y } else { x }
 | 计算 2³¹ 需要多少次乘法？ | [快速求幂](https://langrify.com/zh/playground/#ex=fast_power) · 观察两种算法为何分别用了 31 次和 9 次乘法，再换一个指数。 |
 | 怎样让一颗像素心跳得更快？ | [怦然心动](https://langrify.com/zh/playground/#ex=heart_pulse) · 先改帧间隔，再改波峰。哪一次会改变心形的大小？ |
 
-[完整练习目录](EXAMPLES.zh-CN.md)收录了 18 个可以直接修改的程序。[示例指南](https://langrify.com/zh/examples/#panic)还拆解了 6 个触发 panic 的案例，列出了出错的输入、对应代码行和修改后再次运行的结果。
+[精选练习目录](EXAMPLES.zh-CN.md)收录了 18 个可以直接修改的程序。[示例指南](https://langrify.com/zh/examples/#panic)还拆解了 6 个触发 panic 的案例，列出了出错的输入、对应代码行和修改后再次运行的结果。 [练习场全部示例](https://langrify.com/zh/playground/)
 
 ## 把实验带进笔记本
 
-[**包裹放得进快递柜吗？**](parcel-locker.ipynb) 是一份可以导入 Langrify 的英文练习笔记本。快递柜允许包裹最长边不超过 30 厘米。三个小程序分别展示条件写得太宽、边界判断出错，以及如何改一个字符修好它。
+[**包裹放得进快递柜吗？**](parcel-locker.zh-CN.ipynb) 是一份可以导入 Langrify 的中文练习笔记本。快递柜允许包裹最长边不超过 30 厘米。三个小程序分别展示条件写得太宽、边界判断出错，以及如何改一个字符修好它。
 
 1. 打开上面的笔记本，在 GitHub 选择 **Download raw file**。
-2. 进入[笔记本](https://langrify.com/zh/lab/)，选择「文件 → 上传…」，打开 `parcel-locker.ipynb`。
+2. 进入[笔记本](https://langrify.com/zh/lab/)，选择「文件 → 上传…」，打开 `parcel-locker.zh-CN.ipynb`。
 3. 选中代码单元，按 **Shift + Enter** 逐个运行。第二个程序特意保留了一个无法通过证明检查的错误，先猜猜哪个输入能暴露问题。
 
 每个代码单元都是独立程序。可以用 Markdown 写下预测，在修改前保存检查点，最后把结果和笔记一起下载。需要额外的证明文件时，在单独的单元首行写入 `%%file specs/Lib.antt`，在下面填写定义并先运行这个单元。[双文件最大值示例](https://langrify.com/zh/what-is-rattle/)解释了怎样将程序和数学定义放在不同文件中。
 
 ## 四章课程怎么学
 
-- **[快速上手](https://langrify.com/zh/learn/#hello-world)** — 改一句问候语，观察字符串怎样转换成字节并输出。
+- **[快速上手](https://langrify.com/zh/learn/#hello-world)** — 改一句问候语，观察字符串怎样转换成字节并输出。接着记录两轮得分，再调试三轮最高分函数。
 - **[全部语法](https://langrify.com/zh/learn/#contracts)** — 从 `requires` 和 `ensures` 学起，再看借用、循环、不变量、泛型、异步和向量操作。
 - **[Rattle 实验](https://langrify.com/zh/learn/#experiments)** — 通过 30 个实验理解语言行为。可以先试试[字符串的字节数](https://langrify.com/zh/learn/#exp-length-units)或[循环何时结束](https://langrify.com/zh/learn/#exp-loop-termination)。
 - **[本地安装](https://langrify.com/zh/learn/#install)** — 根据 Linux、WSL 2 或 Apple Silicon 环境选择安装方式，再检查工具链是否可用。
@@ -109,7 +113,7 @@ Rattle 实时运行使用托管的 Linux 环境。对照实验中的单文件 Ru
 
 ## 使用方式与语言
 
-未修改的内置示例可以免费体验。游客首次可领取 50 积分，其中 20 个当日积分在 UTC 午夜到期。修改后的代码每次运行或检查消耗 1 积分，每次完整的 AI 回答消耗 6 积分。详见[当前方案与额度](https://langrify.com/zh/pricing/)。
+阅读课程和查看录制结果免费。实时运行 Rattle 和检查证明按服务器耗时扣除积分，未修改的示例也一样。AI 助教按输入和输出的 token 总量计费。详见[赠送积分和费率](https://langrify.com/zh/pricing/)。
 
 分享链接可能包含完整源码。提问时，助教可能收到代码、输出和相关笔记内容。请避免填写敏感信息，运行别人分享的程序前先检查源码。[隐私与存储说明](https://langrify.com/zh/info/privacy/)
 

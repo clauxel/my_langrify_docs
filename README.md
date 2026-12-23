@@ -1,12 +1,16 @@
-# Langrify · Learn Rattle by writing code
+# Langrify · Learn Rattle and AnTT by writing code
 
-[**Open Langrify**](https://langrify.com/?utm_source=github.com&utm_medium=referral&utm_campaign=langrify_guide) · [Playground](https://langrify.com/playground/) · [Notebook Lab](https://langrify.com/lab/) · [18 exercises](EXAMPLES.md) · [简体中文](README.zh-CN.md)
+**English** · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [Português do Brasil](README.pt-BR.md) · [Français](README.fr.md)
+
+[Langrify](https://langrify.com/?utm_source=github.com&utm_medium=referral&utm_campaign=langrify_guide) is an independent learning platform for the Rattle programming language and AnTT. Run Rattle online, check proofs, compare code with Rust and ask an AI tutor about a compiler error, all from your browser.
+
+[Playground](https://langrify.com/playground/) · [Notebook Lab](https://langrify.com/lab/) · [18 selected Rattle exercises](EXAMPLES.md) · [30 days of Rattle and AnTT](LEARNING-PATH.md)
+
+[Rattle vs. Rust](RATTLE-VS-RUST.md) · [Rattle benchmarks](BENCHMARKS.md) · [Langrify FAQ](FAQ.md) · [Rattle resources](RESOURCES.md)
 
 [![Langrify shows a Rattle maximum function with its postcondition highlighted and the recorded proof result.](assets/langrify-en.jpg)](https://langrify.com/playground/#ex=max-contract)
 
 **Can a function return 255 for every input and still pass a proof check?** Yes, even if you named it `max`. The interesting part is figuring out which promise you forgot to write.
-
-[Langrify](https://langrify.com/) is an independent, interactive guide to the Rattle programming language. You can edit a program, run it, check a mathematical claim about its behavior and ask an AI tutor about the first line you don't understand. All you need to start is a browser.
 
 **Langrify makes proofs approachable by starting with a question you can answer in your head.** You already know the larger of 3 and 7. That leaves you free to ask why a checker would accept 255.
 
@@ -61,7 +65,7 @@ The ferry exercise is a particularly good introduction to boundary errors. You c
 | How many multiplications does 2³¹ take? | [Fast powers](https://langrify.com/playground/#ex=fast_power) · Compare 31 multiplications with 9, then change the exponent. |
 | What makes a heart beat faster? | [Pixel heart](https://langrify.com/playground/#ex=heart_pulse) · Change the frame delay, then change the peaks. Which edit changes the shape? |
 
-[Browse all 18 editable programs](EXAMPLES.md) for puzzles, animation, data structures, error handling and contracts. The [examples guide](https://langrify.com/examples/#panic) also walks through six programs that panic, with the triggering inputs and a successful second run for each.
+[Explore 18 selected programs](EXAMPLES.md) for puzzles, animation, data structures, error handling and contracts. The [examples guide](https://langrify.com/examples/#panic) also walks through six programs that panic, with the triggering inputs and a successful second run for each. [All programs in the Playground](https://langrify.com/playground/)
 
 ## Take an experiment into Notebook Lab
 
@@ -75,7 +79,7 @@ Each code cell is a complete program. Keep predictions in Markdown cells, save a
 
 ## Find your way through the course
 
-- **[Quick Start](https://langrify.com/learn/#hello-world)** — Change the greeting, read the output and trace the text from a string to the bytes written by the program.
+- **[Quick Start](https://langrify.com/learn/#hello-world)** — Change the greeting, read the output and trace the text from a string to the bytes written by the program. Then track two scores and debug a three-way maximum.
 - **[All Syntax](https://langrify.com/learn/#contracts)** — Start with `requires` and `ensures`. Follow the examples into borrowing, loops, invariants, generics, async code and vector operations.
 - **[Rattle Experiments](https://langrify.com/learn/#experiments)** — Work through 30 experiments. Try [counting bytes in a string](https://langrify.com/learn/#exp-length-units) or [checking whether a loop finishes](https://langrify.com/learn/#exp-loop-termination).
 - **[Local Installation](https://langrify.com/learn/#install)** — Choose a setup for Linux, WSL 2 or Apple Silicon and check that the toolchain works.
@@ -109,7 +113,7 @@ Live Rattle runs use a hosted Linux environment. The Rust comparison runs single
 
 ## Access and languages
 
-Unchanged starters are free to explore. Guests can claim 50 credits on their first visit, including 20 daily credits that expire at midnight UTC. Running or checking edited code uses 1 credit per attempt. A completed tutor answer uses 6. See [current plans and allowances](https://langrify.com/pricing/) for details.
+Reading the lessons and viewing recorded results is free. Live Rattle runs and proof checks use credits based on server time, even for unchanged examples. AI tutoring uses credits based on input and output tokens. See [free credits and rates](https://langrify.com/pricing/).
 
 Shared links can contain the full source. Tutor questions can include code, output and relevant notebook context. Keep sensitive material out of examples and review shared programs before running them. [Privacy and storage](https://langrify.com/info/privacy/)
 
